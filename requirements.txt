@@ -1,0 +1,8 @@
+pylsl>=1.16
+numpy>=1.24
+pyqt5>=5.15
+pyqtgraph>=0.13
+scipy>=1.10
+opencv-python>=4.8
+Pillow>=10.0
+sounddevice>=0.4

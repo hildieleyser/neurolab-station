@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.xdf
+*.avi
+*.mp4
+recordings/
+.vscode/
+.idea/
